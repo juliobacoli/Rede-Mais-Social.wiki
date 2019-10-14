@@ -1,0 +1,5 @@
+Protótipos de tela
+
+- Solicita Afiliação (Ator Voluntário)
+
+- Aprova Afiliação
