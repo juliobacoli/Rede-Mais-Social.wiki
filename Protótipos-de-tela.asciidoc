@@ -3,7 +3,7 @@ Protótipos de tela
 - Solicita Afiliação (Ator Voluntário)
 
 TELA 1 – Afiliação Voluntário
-
+https://user-images.githubusercontent.com/36744554/67163768-40647b80-f349-11e9-8972-c00b8cf54863.png
 
 TELA 2 – Formulário
 https://user-images.githubusercontent.com/36744554/67163775-6427c180-f349-11e9-9b69-abac71c65c72.png
