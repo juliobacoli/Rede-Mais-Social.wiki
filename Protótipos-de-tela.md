@@ -1,5 +1,3 @@
-Protótipos de tela
-
 - Solicita Afiliação (Ator Voluntário)
 
 TELA 1 – Afiliação Voluntário
