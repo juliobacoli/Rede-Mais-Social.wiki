@@ -1,1 +1,4 @@
-- Diagrama de sequência
+- Solicita Afiliação
+
+
+- Aprova Afiliação
